@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="768" viewBox="0 0 512 768">
+  <title>Black Figure silhouette preview</title>
+  <rect width="512" height="768" fill="#ffffff"/>
+  <g fill="#050505">
+    <circle cx="256" cy="104" r="58"/>
+    <path d="M194 181 Q256 158 318 181 L336 382 Q256 410 176 382 Z"/>
+    <path d="M190 190 Q162 205 145 252 L92 420 Q83 448 105 457 Q128 466 141 438 L211 286 Z"/>
+    <path d="M322 190 Q350 205 367 252 L420 420 Q429 448 407 457 Q384 466 371 438 L301 286 Z"/>
+    <path d="M190 375 Q256 400 322 375 L304 493 L285 740 Q282 765 258 765 Q233 765 235 738 L239 505 L224 738 Q222 765 198 765 Q174 765 178 740 L208 493 Z"/>
+  </g>
+</svg>
