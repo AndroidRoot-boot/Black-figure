@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<title>Black Figure — flat silhouette front and edge views</title>
+<rect width="900" height="700" fill="#f4f4f4"/>
+<g fill="#000">
+  <!-- Front: one flat, featureless silhouette plane -->
+  <g transform="translate(170 45)">
+    <path d="M170 8 C145 8 130 27 130 52 L130 91 C130 111 142 124 157 131 L105 151 Q76 160 68 191 L55 293 Q50 316 33 335 L5 398 Q-2 416 10 424 Q22 432 34 415 L78 349 L92 286 L92 381 Q93 408 106 427 L90 610 Q88 636 112 638 L148 638 Q165 637 166 617 L177 451 L189 617 Q190 638 210 638 L247 638 Q269 637 264 612 L241 428 Q254 406 254 380 L254 286 L269 349 L313 415 Q325 432 337 424 Q349 416 342 398 L314 335 Q297 316 292 293 L280 191 Q272 160 243 151 L191 131 C206 124 218 111 218 91 L218 52 C218 27 202 8 177 8 Z"/>
+  </g>
+  <!-- Side: edge-on thickness is only a narrow strip -->
+  <rect x="690" y="53" width="7" height="625" rx="3" />
+</g>
+<g fill="#222" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">
+  <text x="340" y="680">FRONT VIEW</text>
+  <text x="693" y="680">LEFT SIDE (THIN EDGE)</text>
+</g>
+</svg>
