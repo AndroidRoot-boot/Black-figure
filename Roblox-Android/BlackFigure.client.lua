@@ -7,7 +7,12 @@ local TweenService = game:GetService("TweenService")
 
 local localPlayer = Players.LocalPlayer
 local remote = ReplicatedStorage:WaitForChild("BlackFigureEvent")
-local isAdmin = game.CreatorType == Enum.CreatorType.User and localPlayer.UserId == game.CreatorId
+-- For group-owned experiences, add the same trusted UserIds as in the server script.
+local ADMIN_USER_IDS = {
+    -- [123456789] = true,
+}
+local isAdmin = (game.CreatorType == Enum.CreatorType.User and localPlayer.UserId == game.CreatorId)
+    or ADMIN_USER_IDS[localPlayer.UserId] == true
 
 local gui = Instance.new("ScreenGui")
 gui.Name = "BlackFigureGui"
@@ -170,5 +175,5 @@ local function actionButton(text, x, color, action)
     end)
 end
 actionButton("SHOW FIGURE", 94, Color3.fromRGB(100, 45, 130), "SHOW")
-actionButton("HIDE", 214, Color3.fromRGB(65, 65, 72), "HIDE")
+actionButton("HIDE", 198, Color3.fromRGB(65, 65, 72), "HIDE")
 refresh()
